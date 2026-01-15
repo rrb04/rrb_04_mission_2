@@ -1,0 +1,14 @@
+C:\Users\Ryan\source\repos\assignment_1_DieRolling\bin\Debug\net10.0\assignment_1_DieRolling.exe
+C:\Users\Ryan\source\repos\assignment_1_DieRolling\bin\Debug\net10.0\assignment_1_DieRolling.deps.json
+C:\Users\Ryan\source\repos\assignment_1_DieRolling\bin\Debug\net10.0\assignment_1_DieRolling.runtimeconfig.json
+C:\Users\Ryan\source\repos\assignment_1_DieRolling\bin\Debug\net10.0\assignment_1_DieRolling.dll
+C:\Users\Ryan\source\repos\assignment_1_DieRolling\bin\Debug\net10.0\assignment_1_DieRolling.pdb
+C:\Users\Ryan\source\repos\assignment_1_DieRolling\obj\Debug\net10.0\assignment_1_DieRolling.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ryan\source\repos\assignment_1_DieRolling\obj\Debug\net10.0\assignment_1_DieRolling.AssemblyInfoInputs.cache
+C:\Users\Ryan\source\repos\assignment_1_DieRolling\obj\Debug\net10.0\assignment_1_DieRolling.AssemblyInfo.cs
+C:\Users\Ryan\source\repos\assignment_1_DieRolling\obj\Debug\net10.0\assignment_1_DieRolling.csproj.CoreCompileInputs.cache
+C:\Users\Ryan\source\repos\assignment_1_DieRolling\obj\Debug\net10.0\assignment_1_DieRolling.dll
+C:\Users\Ryan\source\repos\assignment_1_DieRolling\obj\Debug\net10.0\refint\assignment_1_DieRolling.dll
+C:\Users\Ryan\source\repos\assignment_1_DieRolling\obj\Debug\net10.0\assignment_1_DieRolling.pdb
+C:\Users\Ryan\source\repos\assignment_1_DieRolling\obj\Debug\net10.0\assignment_1_DieRolling.genruntimeconfig.cache
+C:\Users\Ryan\source\repos\assignment_1_DieRolling\obj\Debug\net10.0\ref\assignment_1_DieRolling.dll

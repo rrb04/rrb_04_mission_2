@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "assignment_1_DieRolling/1.0.0": {
+        "runtime": {
+          "assignment_1_DieRolling.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "assignment_1_DieRolling/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
